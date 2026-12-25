@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.*
+vendor/
+
+# Build output
+dist/
+build/
+out/
+release/
+coverage/
+.next/
+.nuxt/
+.turbo/
+.cache/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Logs and runtime data
+*.log
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# Local databases and generated state
+*.sqlite
+*.sqlite3
+*.db
+data/
+uploads/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+*.swo
+
+# Temporary files
+tmp/
+temp/
+*.tmp

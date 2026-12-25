@@ -2,65 +2,64 @@
 
 ### Your Devices. Your Controls. Your Deck.
 
-OpenDeck is a self-hosted, open-source control deck that turns any browser-enabled device into a customizable remote control for your computer.
+OpenDeck is an open-source project exploring how to turn any browser-enabled device into a customizable control deck for a computer.
 
-Control your system, manage media playback, launch applications, monitor system resources, and automate everyday workflows — all from one customizable interface.
+The goal is to let people use a phone, tablet, laptop, or another browser-enabled device to trigger useful actions on a host computer through a self-hosted, local-first experience.
 
-**One computer. Multiple devices. Unlimited possibilities.**
+> **Project status: early development.** This repository is being prepared for active development. The current implementation, supported platforms, setup steps, and available features must be verified against the source code before being described as supported.
 
 ## Why OpenDeck?
 
-Dedicated control hardware can be expensive, restrictive, and tied to a particular ecosystem.
+Dedicated control hardware can be expensive or tied to a particular ecosystem. OpenDeck aims to make customizable control accessible using devices people already own.
 
-OpenDeck aims to make customizable control accessible to everyone using devices they already own.
+## Product direction
 
-- **Universal:** Use a phone, tablet, laptop, or another browser-enabled device.
-- **Self-hosted:** Run the host service on your own computer.
-- **Local-first:** Keep control and communication within your own network.
-- **Customizable:** Create buttons, layouts, pages, profiles, and macros.
-- **Extensible:** Build integrations using a plugin architecture.
-- **Open source:** Inspect, improve, and contribute to the project.
+The project is exploring:
 
-## Planned Features
+- A customizable button grid, pages, and profiles.
+- System volume and media playback controls.
+- Application launching through explicitly configured actions.
+- System monitoring widgets.
+- Keyboard shortcuts and multi-step macros.
+- Secure pairing for multiple browser-enabled devices.
+- An extensible integration/plugin model.
+- Host support across desktop platforms.
 
-- Customizable control deck and button layouts
-- System volume and media controls
-- Application launching and management
-- System monitoring
-- Keyboard shortcuts and macros
-- Multiple connected devices
-- Plugin integrations
-- Cross-platform host support
+These are roadmap items unless the current source code and documentation explicitly identify them as implemented. See [ROADMAP.md](ROADMAP.md).
 
-*Feature availability depends on implementation status. See the roadmap.*
+## Design principles
 
-## Project Status
+- **Local-first:** core control should work on a user's own machine and network.
+- **Self-hosted:** users should retain control of the host service and their data.
+- **Secure by design:** remote actions must be authenticated, authorized, validated, and restricted.
+- **Device agnostic:** the control interface should work in modern browsers.
+- **Extensible:** integrations should use documented interfaces and explicit permissions.
+- **Transparent:** supported features and limitations should be documented honestly.
 
-OpenDeck is under active development. Features, architecture, and APIs may change as the project evolves.
+## Getting started
 
-Contributions, testing, bug reports, and feedback are welcome.
+Installation and development instructions will be added after the current application source, runtime, and supported platforms have been audited. Do not expose an experimental host-control service directly to the public internet.
 
-## Getting Started
+## Project documentation
 
-Installation instructions and supported platforms will be documented as the first stable release approaches.
-
-## Roadmap
-
-See [ROADMAP.md](ROADMAP.md) for planned features and development priorities.
+- [Roadmap](ROADMAP.md)
+- [Contributing](CONTRIBUTING.md)
+- [Security policy](SECURITY.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Changelog](CHANGELOG.md)
+- [Agent instructions](AGENTS.md)
 
 ## Contributing
 
-We welcome bug reports, feature suggestions, documentation improvements, and code contributions.
-
-Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request.
+Bug reports, feature proposals, documentation improvements, and code contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and open an issue before starting substantial work.
 
 ## Security
 
-OpenDeck can control parts of your computer. Security is a core design requirement. Please report vulnerabilities privately using the process in [SECURITY.md](SECURITY.md).
+Because OpenDeck is intended to control a host computer, security is a core requirement. Please report vulnerabilities privately as described in [SECURITY.md](SECURITY.md). Do not publish exploit details in public issues.
 
 ## License
 
-See [LICENSE](LICENSE).
+OpenDeck is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ---
 
